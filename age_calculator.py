@@ -1,7 +1,7 @@
 from datetime import datetime
 from dateutil.relativedelta import relativedelta
 
-def calculate_age():
+def calculate_age(): 
     dob_input = input("Enter your Date of Birth (DD-MM-YYYY): ")
     try:
         dob = datetime.strptime(dob_input, "%d-%m-%Y").date()
