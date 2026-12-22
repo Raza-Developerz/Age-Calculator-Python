@@ -18,9 +18,9 @@ def calculate_age():
         print("-"*35)
         print(f" Your Age     : {diff.years} Years, {diff.months} Months, {diff.days} Days")
         print("="*35)
-        next_bday = dob.replace(year=today.year)
+        next_bday = dob + relativedelta(year=today.year)
         if next_bday < today:
-            next_bday = next_bday.replace(year=today.year + 1)
+            next_bday = dob + relativedelta(year=today.year + 1)
         days_left = (next_bday - today).days
         print(f" Next Birthday: {next_bday.strftime('%d %B')} - {days_left} days left 🎂")
     except ValueError:
